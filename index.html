@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Більше число — Цвинтар</title>
+</head>
+<body background="bg.png" bgcolor="#000000" text="#d8d2c0">
+
+  <h1 align="center"><font face="Georgia, 'Times New Roman', serif" color="#e8e2d0">☠ Більше число ☠</font></h1>
+  <p align="center"><font face="Georgia, 'Times New Roman', serif" color="#b8b2a0"><i>Туман огортає цвинтар. Гра до 3 перемог — виграє той, у кого число більше.</i></font></p>
+
+  <table width="100%" cellpadding="8" cellspacing="0" align="center">
+    <tr align="center">
+      <td width="35%"><h2><font face="Georgia, 'Times New Roman', serif" color="#e8e2d0" id="userName">User</font></h2></td>
+      <td width="30%"></td>
+      <td width="35%"><h2><font face="Georgia, 'Times New Roman', serif" color="#e8e2d0">Computer</font></h2></td>
+    </tr>
+    <tr align="center">
+      <td width="35%"><table width="70%" bgcolor="#2a2a2e" border="2" bordercolor="#8c1414" cellpadding="6"><tr><td align="center"><font face="Georgia, 'Times New Roman', serif" color="#e8e2d0" size="5"><b id="userScore">0</b></font></td></tr></table></td>
+      <td width="30%"></td>
+      <td width="35%"><table width="70%" bgcolor="#2a2a2e" border="2" bordercolor="#8c1414" cellpadding="6"><tr><td align="center"><font face="Georgia, 'Times New Roman', serif" color="#e8e2d0" size="5"><b id="compScore">0</b></font></td></tr></table></td>
+    </tr>
+    <tr align="center" valign="middle">
+      <td width="35%"><img id="userImg" src="dice1.png" alt="Число користувача" width="80%"></td>
+      <td width="30%">
+        <img id="generate" src="generate.png" alt="Generate" width="90%"><br><br>
+        <button id="restart" hidden>⚰ Грати знову</button>
+      </td>
+      <td width="35%"><img id="compImg" src="dice1.png" alt="Число комп'ютера" width="80%"></td>
+    </tr>
+  </table>
+
+  <h3 align="center"><font face="Georgia, 'Times New Roman', serif" color="#e8e2d0" id="msg">&nbsp;</font></h3>
+
+  <script src="script.js"></script>
+</body>
+</html>
